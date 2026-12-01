@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wafer-adp-paper"
+version = "1.0.0"
+description = "Chapter 4 wafer-lot scheduling ADP reproduction"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.32", "pandas>=2.0"]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+wafer-adp = "wafer_adp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

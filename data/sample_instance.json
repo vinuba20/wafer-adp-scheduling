@@ -1,0 +1,94 @@
+{
+  "horizon": 60,
+  "equipment": [
+    {
+      "id": "E1",
+      "chambers": [
+        "C1",
+        "C2"
+      ],
+      "cassette_modules": [
+        "B1"
+      ]
+    }
+  ],
+  "chambers": [
+    {
+      "id": "C1",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R1",
+        "R2"
+      ],
+      "processing_times": {
+        "R1": 8,
+        "R2": 10
+      },
+      "setup_times": {
+        "R1": 2,
+        "R2": 2
+      }
+    },
+    {
+      "id": "C2",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R1"
+      ],
+      "processing_times": {
+        "R1": 7
+      },
+      "setup_times": {
+        "R1": 1
+      }
+    }
+  ],
+  "lots": [
+    {
+      "id": "L1",
+      "equipment_id": "E1",
+      "process_step": "K1",
+      "release_time": 0,
+      "recipe": "R1",
+      "wafer_count": 6
+    },
+    {
+      "id": "L2",
+      "equipment_id": "E1",
+      "process_step": "K2",
+      "release_time": 5,
+      "recipe": "R2",
+      "wafer_count": 4
+    }
+  ],
+  "bundles": [
+    {
+      "id": "W1",
+      "lot_id": "L1",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 3,
+      "release_time": 0
+    },
+    {
+      "id": "W2",
+      "lot_id": "L1",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 3,
+      "release_time": 0
+    },
+    {
+      "id": "W3",
+      "lot_id": "L2",
+      "process_step": "K2",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 5
+    }
+  ],
+  "targets": {
+    "K1": 5,
+    "K2": 4
+  }
+}

@@ -1,0 +1,1521 @@
+{
+  "horizon": 120,
+  "equipment": [
+    {
+      "id": "E1",
+      "chambers": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "cassette_modules": [
+        "E1_M1",
+        "E1_M2",
+        "E1_M3"
+      ]
+    },
+    {
+      "id": "E2",
+      "chambers": [
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "cassette_modules": [
+        "E2_M1",
+        "E2_M2",
+        "E2_M3"
+      ]
+    },
+    {
+      "id": "E3",
+      "chambers": [
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "cassette_modules": [
+        "E3_M1",
+        "E3_M2",
+        "E3_M3"
+      ]
+    },
+    {
+      "id": "E4",
+      "chambers": [
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24"
+      ],
+      "cassette_modules": [
+        "E4_M1",
+        "E4_M2",
+        "E4_M3"
+      ]
+    }
+  ],
+  "chambers": [
+    {
+      "id": "C1",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 15,
+        "R2": 13,
+        "R3": 11,
+        "R4": 12
+      },
+      "setup_times": {
+        "R1": 3,
+        "R2": 2,
+        "R3": 3,
+        "R4": 1
+      }
+    },
+    {
+      "id": "C2",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 7,
+        "R2": 10,
+        "R3": 13,
+        "R4": 13
+      },
+      "setup_times": {
+        "R1": 3,
+        "R2": 3,
+        "R3": 4,
+        "R4": 2
+      }
+    },
+    {
+      "id": "C3",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 15,
+        "R2": 7,
+        "R3": 9
+      },
+      "setup_times": {
+        "R1": 2,
+        "R2": 2,
+        "R3": 2
+      }
+    },
+    {
+      "id": "C4",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 12,
+        "R2": 15,
+        "R3": 8
+      },
+      "setup_times": {
+        "R1": 1,
+        "R2": 3,
+        "R3": 4
+      }
+    },
+    {
+      "id": "C5",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 8,
+        "R3": 15,
+        "R4": 14
+      },
+      "setup_times": {
+        "R2": 2,
+        "R3": 4,
+        "R4": 3
+      }
+    },
+    {
+      "id": "C6",
+      "equipment_id": "E1",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 7,
+        "R3": 13,
+        "R4": 12
+      },
+      "setup_times": {
+        "R2": 1,
+        "R3": 3,
+        "R4": 1
+      }
+    },
+    {
+      "id": "C7",
+      "equipment_id": "E2",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 14,
+        "R2": 12,
+        "R3": 16,
+        "R4": 7
+      },
+      "setup_times": {
+        "R1": 4,
+        "R2": 2,
+        "R3": 1,
+        "R4": 2
+      }
+    },
+    {
+      "id": "C8",
+      "equipment_id": "E2",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 10,
+        "R2": 15,
+        "R3": 12,
+        "R4": 7
+      },
+      "setup_times": {
+        "R1": 3,
+        "R2": 1,
+        "R3": 3,
+        "R4": 2
+      }
+    },
+    {
+      "id": "C9",
+      "equipment_id": "E2",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 16,
+        "R2": 15,
+        "R3": 15
+      },
+      "setup_times": {
+        "R1": 2,
+        "R2": 3,
+        "R3": 3
+      }
+    },
+    {
+      "id": "C10",
+      "equipment_id": "E2",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 12,
+        "R2": 12,
+        "R3": 9
+      },
+      "setup_times": {
+        "R1": 3,
+        "R2": 1,
+        "R3": 3
+      }
+    },
+    {
+      "id": "C11",
+      "equipment_id": "E2",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 12,
+        "R3": 7,
+        "R4": 7
+      },
+      "setup_times": {
+        "R2": 3,
+        "R3": 1,
+        "R4": 4
+      }
+    },
+    {
+      "id": "C12",
+      "equipment_id": "E2",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 11,
+        "R3": 14,
+        "R4": 7
+      },
+      "setup_times": {
+        "R2": 2,
+        "R3": 3,
+        "R4": 3
+      }
+    },
+    {
+      "id": "C13",
+      "equipment_id": "E3",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 8,
+        "R2": 14,
+        "R3": 7,
+        "R4": 16
+      },
+      "setup_times": {
+        "R1": 2,
+        "R2": 4,
+        "R3": 4,
+        "R4": 4
+      }
+    },
+    {
+      "id": "C14",
+      "equipment_id": "E3",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 9,
+        "R2": 10,
+        "R3": 11,
+        "R4": 9
+      },
+      "setup_times": {
+        "R1": 1,
+        "R2": 2,
+        "R3": 1,
+        "R4": 3
+      }
+    },
+    {
+      "id": "C15",
+      "equipment_id": "E3",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 12,
+        "R2": 12,
+        "R3": 7
+      },
+      "setup_times": {
+        "R1": 2,
+        "R2": 4,
+        "R3": 1
+      }
+    },
+    {
+      "id": "C16",
+      "equipment_id": "E3",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 11,
+        "R2": 11,
+        "R3": 13
+      },
+      "setup_times": {
+        "R1": 4,
+        "R2": 1,
+        "R3": 1
+      }
+    },
+    {
+      "id": "C17",
+      "equipment_id": "E3",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 15,
+        "R3": 10,
+        "R4": 10
+      },
+      "setup_times": {
+        "R2": 3,
+        "R3": 2,
+        "R4": 3
+      }
+    },
+    {
+      "id": "C18",
+      "equipment_id": "E3",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 7,
+        "R3": 14,
+        "R4": 16
+      },
+      "setup_times": {
+        "R2": 4,
+        "R3": 4,
+        "R4": 2
+      }
+    },
+    {
+      "id": "C19",
+      "equipment_id": "E4",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 15,
+        "R2": 13,
+        "R3": 15,
+        "R4": 14
+      },
+      "setup_times": {
+        "R1": 1,
+        "R2": 4,
+        "R3": 2,
+        "R4": 2
+      }
+    },
+    {
+      "id": "C20",
+      "equipment_id": "E4",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R1": 14,
+        "R2": 12,
+        "R3": 10,
+        "R4": 12
+      },
+      "setup_times": {
+        "R1": 1,
+        "R2": 4,
+        "R3": 1,
+        "R4": 3
+      }
+    },
+    {
+      "id": "C21",
+      "equipment_id": "E4",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 16,
+        "R2": 9,
+        "R3": 15
+      },
+      "setup_times": {
+        "R1": 2,
+        "R2": 3,
+        "R3": 3
+      }
+    },
+    {
+      "id": "C22",
+      "equipment_id": "E4",
+      "eligible_recipes": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "processing_times": {
+        "R1": 9,
+        "R2": 10,
+        "R3": 11
+      },
+      "setup_times": {
+        "R1": 4,
+        "R2": 3,
+        "R3": 4
+      }
+    },
+    {
+      "id": "C23",
+      "equipment_id": "E4",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 16,
+        "R3": 8,
+        "R4": 15
+      },
+      "setup_times": {
+        "R2": 1,
+        "R3": 1,
+        "R4": 2
+      }
+    },
+    {
+      "id": "C24",
+      "equipment_id": "E4",
+      "eligible_recipes": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "processing_times": {
+        "R2": 16,
+        "R3": 15,
+        "R4": 9
+      },
+      "setup_times": {
+        "R2": 4,
+        "R3": 4,
+        "R4": 4
+      }
+    }
+  ],
+  "lots": [
+    {
+      "id": "L1",
+      "equipment_id": "E1",
+      "process_step": "K1",
+      "release_time": 0,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L2",
+      "equipment_id": "E2",
+      "process_step": "K1",
+      "release_time": 7,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L3",
+      "equipment_id": "E3",
+      "process_step": "K1",
+      "release_time": 14,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L4",
+      "equipment_id": "E4",
+      "process_step": "K1",
+      "release_time": 21,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L5",
+      "equipment_id": "E1",
+      "process_step": "K1",
+      "release_time": 28,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L6",
+      "equipment_id": "E2",
+      "process_step": "K1",
+      "release_time": 35,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L7",
+      "equipment_id": "E3",
+      "process_step": "K1",
+      "release_time": 42,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L8",
+      "equipment_id": "E4",
+      "process_step": "K1",
+      "release_time": 49,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L13",
+      "equipment_id": "E1",
+      "process_step": "K2",
+      "release_time": 19,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L14",
+      "equipment_id": "E2",
+      "process_step": "K2",
+      "release_time": 26,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L15",
+      "equipment_id": "E3",
+      "process_step": "K2",
+      "release_time": 33,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L16",
+      "equipment_id": "E4",
+      "process_step": "K2",
+      "release_time": 40,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L17",
+      "equipment_id": "E1",
+      "process_step": "K2",
+      "release_time": 47,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L18",
+      "equipment_id": "E2",
+      "process_step": "K2",
+      "release_time": 54,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L19",
+      "equipment_id": "E3",
+      "process_step": "K2",
+      "release_time": 61,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L20",
+      "equipment_id": "E4",
+      "process_step": "K2",
+      "release_time": 3,
+      "recipe": "R1",
+      "wafer_count": 12
+    },
+    {
+      "id": "L25",
+      "equipment_id": "E1",
+      "process_step": "K3",
+      "release_time": 38,
+      "recipe": "R3",
+      "wafer_count": 12
+    },
+    {
+      "id": "L26",
+      "equipment_id": "E2",
+      "process_step": "K3",
+      "release_time": 45,
+      "recipe": "R3",
+      "wafer_count": 12
+    },
+    {
+      "id": "L27",
+      "equipment_id": "E3",
+      "process_step": "K3",
+      "release_time": 52,
+      "recipe": "R3",
+      "wafer_count": 12
+    },
+    {
+      "id": "L28",
+      "equipment_id": "E4",
+      "process_step": "K3",
+      "release_time": 59,
+      "recipe": "R3",
+      "wafer_count": 12
+    },
+    {
+      "id": "L29",
+      "equipment_id": "E1",
+      "process_step": "K3",
+      "release_time": 1,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L30",
+      "equipment_id": "E2",
+      "process_step": "K3",
+      "release_time": 8,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L31",
+      "equipment_id": "E3",
+      "process_step": "K3",
+      "release_time": 15,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L32",
+      "equipment_id": "E4",
+      "process_step": "K3",
+      "release_time": 22,
+      "recipe": "R4",
+      "wafer_count": 12
+    },
+    {
+      "id": "L37",
+      "equipment_id": "E1",
+      "process_step": "K4",
+      "release_time": 57,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L38",
+      "equipment_id": "E2",
+      "process_step": "K4",
+      "release_time": 64,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L39",
+      "equipment_id": "E3",
+      "process_step": "K4",
+      "release_time": 6,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L40",
+      "equipment_id": "E4",
+      "process_step": "K4",
+      "release_time": 13,
+      "recipe": "R2",
+      "wafer_count": 12
+    },
+    {
+      "id": "L41",
+      "equipment_id": "E1",
+      "process_step": "K4",
+      "release_time": 20,
+      "recipe": "R3",
+      "wafer_count": 12
+    },
+    {
+      "id": "L42",
+      "equipment_id": "E2",
+      "process_step": "K4",
+      "release_time": 27,
+      "recipe": "R3",
+      "wafer_count": 12
+    }
+  ],
+  "bundles": [
+    {
+      "id": "L1_B1",
+      "lot_id": "L1",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 0
+    },
+    {
+      "id": "L1_B2",
+      "lot_id": "L1",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 0
+    },
+    {
+      "id": "L1_B3",
+      "lot_id": "L1",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 0
+    },
+    {
+      "id": "L2_B1",
+      "lot_id": "L2",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 7
+    },
+    {
+      "id": "L2_B2",
+      "lot_id": "L2",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 7
+    },
+    {
+      "id": "L2_B3",
+      "lot_id": "L2",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 7
+    },
+    {
+      "id": "L3_B1",
+      "lot_id": "L3",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 14
+    },
+    {
+      "id": "L3_B2",
+      "lot_id": "L3",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 14
+    },
+    {
+      "id": "L3_B3",
+      "lot_id": "L3",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 14
+    },
+    {
+      "id": "L4_B1",
+      "lot_id": "L4",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 21
+    },
+    {
+      "id": "L4_B2",
+      "lot_id": "L4",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 21
+    },
+    {
+      "id": "L4_B3",
+      "lot_id": "L4",
+      "process_step": "K1",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 21
+    },
+    {
+      "id": "L5_B1",
+      "lot_id": "L5",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 28
+    },
+    {
+      "id": "L5_B2",
+      "lot_id": "L5",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 28
+    },
+    {
+      "id": "L5_B3",
+      "lot_id": "L5",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 28
+    },
+    {
+      "id": "L6_B1",
+      "lot_id": "L6",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 35
+    },
+    {
+      "id": "L6_B2",
+      "lot_id": "L6",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 35
+    },
+    {
+      "id": "L6_B3",
+      "lot_id": "L6",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 35
+    },
+    {
+      "id": "L7_B1",
+      "lot_id": "L7",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 42
+    },
+    {
+      "id": "L7_B2",
+      "lot_id": "L7",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 42
+    },
+    {
+      "id": "L7_B3",
+      "lot_id": "L7",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 42
+    },
+    {
+      "id": "L8_B1",
+      "lot_id": "L8",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 49
+    },
+    {
+      "id": "L8_B2",
+      "lot_id": "L8",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 49
+    },
+    {
+      "id": "L8_B3",
+      "lot_id": "L8",
+      "process_step": "K1",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 49
+    },
+    {
+      "id": "L13_B1",
+      "lot_id": "L13",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 19
+    },
+    {
+      "id": "L13_B2",
+      "lot_id": "L13",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 19
+    },
+    {
+      "id": "L13_B3",
+      "lot_id": "L13",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 19
+    },
+    {
+      "id": "L14_B1",
+      "lot_id": "L14",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 26
+    },
+    {
+      "id": "L14_B2",
+      "lot_id": "L14",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 26
+    },
+    {
+      "id": "L14_B3",
+      "lot_id": "L14",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 26
+    },
+    {
+      "id": "L15_B1",
+      "lot_id": "L15",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 33
+    },
+    {
+      "id": "L15_B2",
+      "lot_id": "L15",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 33
+    },
+    {
+      "id": "L15_B3",
+      "lot_id": "L15",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 33
+    },
+    {
+      "id": "L16_B1",
+      "lot_id": "L16",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 40
+    },
+    {
+      "id": "L16_B2",
+      "lot_id": "L16",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 40
+    },
+    {
+      "id": "L16_B3",
+      "lot_id": "L16",
+      "process_step": "K2",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 40
+    },
+    {
+      "id": "L17_B1",
+      "lot_id": "L17",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 47
+    },
+    {
+      "id": "L17_B2",
+      "lot_id": "L17",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 47
+    },
+    {
+      "id": "L17_B3",
+      "lot_id": "L17",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 47
+    },
+    {
+      "id": "L18_B1",
+      "lot_id": "L18",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 54
+    },
+    {
+      "id": "L18_B2",
+      "lot_id": "L18",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 54
+    },
+    {
+      "id": "L18_B3",
+      "lot_id": "L18",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 54
+    },
+    {
+      "id": "L19_B1",
+      "lot_id": "L19",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 61
+    },
+    {
+      "id": "L19_B2",
+      "lot_id": "L19",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 61
+    },
+    {
+      "id": "L19_B3",
+      "lot_id": "L19",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 61
+    },
+    {
+      "id": "L20_B1",
+      "lot_id": "L20",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 3
+    },
+    {
+      "id": "L20_B2",
+      "lot_id": "L20",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 3
+    },
+    {
+      "id": "L20_B3",
+      "lot_id": "L20",
+      "process_step": "K2",
+      "recipe": "R1",
+      "quantity": 4,
+      "release_time": 3
+    },
+    {
+      "id": "L25_B1",
+      "lot_id": "L25",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 38
+    },
+    {
+      "id": "L25_B2",
+      "lot_id": "L25",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 38
+    },
+    {
+      "id": "L25_B3",
+      "lot_id": "L25",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 38
+    },
+    {
+      "id": "L26_B1",
+      "lot_id": "L26",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 45
+    },
+    {
+      "id": "L26_B2",
+      "lot_id": "L26",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 45
+    },
+    {
+      "id": "L26_B3",
+      "lot_id": "L26",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 45
+    },
+    {
+      "id": "L27_B1",
+      "lot_id": "L27",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 52
+    },
+    {
+      "id": "L27_B2",
+      "lot_id": "L27",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 52
+    },
+    {
+      "id": "L27_B3",
+      "lot_id": "L27",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 52
+    },
+    {
+      "id": "L28_B1",
+      "lot_id": "L28",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 59
+    },
+    {
+      "id": "L28_B2",
+      "lot_id": "L28",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 59
+    },
+    {
+      "id": "L28_B3",
+      "lot_id": "L28",
+      "process_step": "K3",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 59
+    },
+    {
+      "id": "L29_B1",
+      "lot_id": "L29",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 1
+    },
+    {
+      "id": "L29_B2",
+      "lot_id": "L29",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 1
+    },
+    {
+      "id": "L29_B3",
+      "lot_id": "L29",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 1
+    },
+    {
+      "id": "L30_B1",
+      "lot_id": "L30",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 8
+    },
+    {
+      "id": "L30_B2",
+      "lot_id": "L30",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 8
+    },
+    {
+      "id": "L30_B3",
+      "lot_id": "L30",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 8
+    },
+    {
+      "id": "L31_B1",
+      "lot_id": "L31",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 15
+    },
+    {
+      "id": "L31_B2",
+      "lot_id": "L31",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 15
+    },
+    {
+      "id": "L31_B3",
+      "lot_id": "L31",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 15
+    },
+    {
+      "id": "L32_B1",
+      "lot_id": "L32",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 22
+    },
+    {
+      "id": "L32_B2",
+      "lot_id": "L32",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 22
+    },
+    {
+      "id": "L32_B3",
+      "lot_id": "L32",
+      "process_step": "K3",
+      "recipe": "R4",
+      "quantity": 4,
+      "release_time": 22
+    },
+    {
+      "id": "L37_B1",
+      "lot_id": "L37",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 57
+    },
+    {
+      "id": "L37_B2",
+      "lot_id": "L37",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 57
+    },
+    {
+      "id": "L37_B3",
+      "lot_id": "L37",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 57
+    },
+    {
+      "id": "L38_B1",
+      "lot_id": "L38",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 64
+    },
+    {
+      "id": "L38_B2",
+      "lot_id": "L38",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 64
+    },
+    {
+      "id": "L38_B3",
+      "lot_id": "L38",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 64
+    },
+    {
+      "id": "L39_B1",
+      "lot_id": "L39",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 6
+    },
+    {
+      "id": "L39_B2",
+      "lot_id": "L39",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 6
+    },
+    {
+      "id": "L39_B3",
+      "lot_id": "L39",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 6
+    },
+    {
+      "id": "L40_B1",
+      "lot_id": "L40",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 13
+    },
+    {
+      "id": "L40_B2",
+      "lot_id": "L40",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 13
+    },
+    {
+      "id": "L40_B3",
+      "lot_id": "L40",
+      "process_step": "K4",
+      "recipe": "R2",
+      "quantity": 4,
+      "release_time": 13
+    },
+    {
+      "id": "L41_B1",
+      "lot_id": "L41",
+      "process_step": "K4",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 20
+    },
+    {
+      "id": "L41_B2",
+      "lot_id": "L41",
+      "process_step": "K4",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 20
+    },
+    {
+      "id": "L41_B3",
+      "lot_id": "L41",
+      "process_step": "K4",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 20
+    },
+    {
+      "id": "L42_B1",
+      "lot_id": "L42",
+      "process_step": "K4",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 27
+    },
+    {
+      "id": "L42_B2",
+      "lot_id": "L42",
+      "process_step": "K4",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 27
+    },
+    {
+      "id": "L42_B3",
+      "lot_id": "L42",
+      "process_step": "K4",
+      "recipe": "R3",
+      "quantity": 4,
+      "release_time": 27
+    }
+  ],
+  "targets": {
+    "K1": 76,
+    "K2": 76,
+    "K3": 76,
+    "K4": 57
+  }
+}
